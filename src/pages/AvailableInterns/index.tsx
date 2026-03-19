@@ -488,19 +488,7 @@ export default function AvailableInterns() {
                   expanded ? "ring-2 ring-emerald-500" : "hover:shadow-lg"
                 }`}
               >
-                {internship.internshipImageUrl && (
-                  <div className="w-full h-44 bg-gray-100">
-                    <img
-                      src={internship.internshipImageUrl}
-                      alt={internship.internshipTitle}
-                      className="w-full h-full object-cover"
-                      onError={(e) => {
-                        (e.currentTarget as HTMLImageElement).style.display =
-                          "none";
-                      }}
-                    />
-                  </div>
-                )}
+                
 
                 <div
                   className="p-6 flex-grow cursor-pointer"
